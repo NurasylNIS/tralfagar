@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Отзывы — Tralfagar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a class="logo" href="index.html">Tralfagar</a>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="about.html">О нас</a>
+        <a href="services.html">Услуги</a>
+        <a href="products.html">Продукты</a>
+        <a class="here" href="reviews.html">Отзывы</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
+    <a class="btn green" href="contacts.html">Записаться</a>
+</header>
+
+<main>
+
+    <p class="crumbs"><a href="index.html">Главная</a> / Отзывы</p>
+    <h1>Отзывы</h1>
+
+    <div class="rating">
+        <div>
+            <p class="big">4,9</p>
+            <p class="stars">★★★★★</p>
+            <p class="slogan">по 320 отзывам</p>
+        </div>
+        <ul>
+            <li>Услуги — 4,9</li>
+            <li>Врачи — 5,0</li>
+            <li>Сервис — 4,8</li>
+        </ul>
+    </div>
+
+    <h2>Что пишут клиенты</h2>
+    <div class="grid three">
+
+        <article class="card review">
+            <div class="who">
+                <span class="avatar">А</span>
+                <b>Айгуль К.</b>
+            </div>
+            <p class="stars">★★★★★</p>
+            <p>Сдала анализы, сразу поговорила с терапевтом. Потом прошла курс массажа. Всё в одном здании, очень удобно.</p>
+            <p class="service">Услуга: общий анализ крови</p>
+        </article>
+
+        <article class="card review">
+            <div class="who">
+                <span class="avatar">Д</span>
+                <b>Дамир С.</b>
+            </div>
+            <p class="stars">★★★★★</p>
+            <p>Спина болела после работы за компьютером. Восемь сеансов массажа, и стало намного легче.</p>
+            <p class="service">Услуга: лечебный массаж спины</p>
+        </article>
+
+        <article class="card review">
+            <div class="who">
+                <span class="avatar">М</span>
+                <b>Мадина Т.</b>
+            </div>
+            <p class="stars">★★★★★</p>
+            <p>Понравилось, что врач сразу сказал, какие витамины взять. Не пришлось искать в другом месте.</p>
+            <p class="service">Услуга: консультация терапевта</p>
+        </article>
+
+        <article class="card review">
+            <div class="who">
+                <span class="avatar">Е</span>
+                <b>Ерлан Ж.</b>
+            </div>
+            <p class="stars">★★★★☆</p>
+            <p>Записался онлайн за минуту. Приняли вовремя. Хотелось бы больше времени на приём.</p>
+            <p class="service">Услуга: консультация диетолога</p>
+        </article>
+
+        <article class="card review">
+            <div class="who">
+                <span class="avatar">С</span>
+                <b>Сауле Б.</b>
+            </div>
+            <p class="stars">★★★★★</p>
+            <p>УЗИ сделали быстро, результат отдали в тот же день. Массажист объяснил, как заниматься дома.</p>
+            <p class="service">Услуга: УЗИ внутренних органов</p>
+        </article>
+
+        <article class="card review">
+            <div class="who">
+                <span class="avatar">Н</span>
+                <b>Нурлан А.</b>
+            </div>
+            <p class="stars">★★★★★</p>
+            <p>Заказал витамины через сайт, забрал в аптеке на первом этаже. Цена совпала с сайтом.</p>
+            <p class="service">Продукт: витамин D3</p>
+        </article>
+
+    </div>
+
+    <h2>Оставьте свой отзыв</h2>
+    <p>Ваш отзыв поможет другим клиентам выбрать услугу.</p>
+
+    <form class="box" action="#" method="post">
+        <label for="name">Имя</label>
+        <input type="text" id="name" name="name" placeholder="Как к вам обращаться">
+
+        <label for="service">Услуга</label>
+        <select id="service" name="service">
+            <option>Общий анализ крови</option>
+            <option>УЗИ внутренних органов</option>
+            <option>Лечебный массаж спины</option>
+            <option>Массаж шеи и плеч</option>
+            <option>Консультация терапевта</option>
+            <option>Консультация диетолога</option>
+        </select>
+
+        <label for="mark">Оценка</label>
+        <select id="mark" name="mark">
+            <option>5 — отлично</option>
+            <option>4 — хорошо</option>
+            <option>3 — нормально</option>
+            <option>2 — плохо</option>
+            <option>1 — очень плохо</option>
+        </select>
+
+        <label for="text">Текст отзыва</label>
+        <textarea id="text" name="text" placeholder="Что вам понравилось или что стоит улучшить"></textarea>
+
+        <button class="btn green" type="submit">Отправить</button>
+    </form>
+
+</main>
+
+<footer>
+    <div class="inner">
+        <div>
+            <b>Tralfagar</b>
+            <p>Услуги и продукты для здоровья в одном месте.</p>
+            <p>Алматы, ул. Абая, 120<br>
+                +7 (727) 300 40 50<br>
+                <a href="mailto:info@tralfagar.kz">info@tralfagar.kz</a></p>
+        </div>
+        <div>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="products.html">Продукты</a></li>
+                <li><a href="reviews.html">Отзывы</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </div>
+        <div class="social">
+            <a href="#">Instagram</a>
+            <a href="#">WhatsApp</a>
+            <a href="#">Telegram</a>
+        </div>
+    </div>
+    <p class="copy">© 2026 Tralfagar</p>
+</footer>
+
+</body>
+</html>
